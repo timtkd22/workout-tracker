@@ -72,11 +72,18 @@ const touchSettings = () => { S.settingsUpdatedAt = now(); };
 
 /* ---------- Programs ---------- */
 let BUILTINS = {};
+// programs/index.json lists the program files that ship with the app, e.g. ["back-to-fitness.json"].
 async function loadBuiltins() {
-  for (const f of BUILTIN_FILES) {
-    try { const p = await (await fetch(f)).json(); p.builtin = true; BUILTINS[p.id] = p; }
-    catch (e) { console.warn('Could not load', f, e); }
-  }
+  let files = BUILTIN_FILES;
+  try {
+    const list = await (await fetch('programs/index.json')).json();
+    if (Array.isArray(list) && list.length) files = list.map((f) => `programs/${f}`);
+  } catch (e) { console.warn('Could not load programs/index.json', e); }
+  const loaded = await Promise.all(files.map(async (f) => {
+    try { const p = await (await fetch(f)).json(); p.builtin = true; return p; }
+    catch (e) { console.warn('Could not load', f, e); return null; }
+  }));
+  for (const p of loaded) if (p && p.id) BUILTINS[p.id] = p;
 }
 function programs() {
   const out = { ...BUILTINS };

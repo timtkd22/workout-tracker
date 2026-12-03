@@ -1,6 +1,6 @@
 // Network first, so updates show up straight away; falls back to the cached copy when offline.
-const CACHE = 'workouts-v2';
-const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'programs/back-to-fitness.json',
+const CACHE = 'workouts-v3';
+const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'programs/index.json', 'programs/back-to-fitness.json',
   'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {
