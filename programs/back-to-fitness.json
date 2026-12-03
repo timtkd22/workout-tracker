@@ -1,0 +1,111 @@
+{
+  "id": "back-to-fitness",
+  "name": "Back to Fitness",
+  "description": "8 weeks, 4 days a week, about an hour each. Two dumbbell days and two run days that build from run/walk intervals to running a full 5K. A good week is Mon: Day 1, Tue: Day 2, Thu: Day 3, Sat: Day 4. For lifts, stay in the rep range; once every set hits the top of the range, go up to the next dumbbell.",
+  "weeks": 8,
+  "days": [
+    {
+      "id": "d1",
+      "name": "Day 1 · Lower body",
+      "minutes": 60,
+      "exercises": [
+        { "id": "warm-up", "name": "Warm-up", "type": "timed", "sets": 1, "seconds": 300,
+          "notes": "March or jog on the spot, leg swings, 10 bodyweight squats, 10 band side-steps each way." },
+        { "id": "goblet-squat", "name": "Goblet squat", "type": "strength", "sets": 3, "reps": "10-12", "rest": 90,
+          "notes": "Hold one dumbbell upright against your chest. Sit down between your heels, chest up, then drive up through your whole foot." },
+        { "id": "db-romanian-deadlift", "name": "Dumbbell Romanian deadlift", "type": "strength", "sets": 3, "reps": "10", "rest": 90,
+          "notes": "Soft knees, push your hips back and let the dumbbells slide down your thighs until you feel your hamstrings. Keep your back flat." },
+        { "id": "reverse-lunge", "name": "Reverse lunge", "type": "strength", "sets": 3, "reps": "8", "perSide": true, "rest": 75,
+          "notes": "Dumbbells at your sides. Step back and lower your back knee towards the floor, then push through the front heel." },
+        { "id": "bulgarian-split-squat", "name": "Bulgarian split squat", "type": "strength", "sets": 2, "reps": "8", "perSide": true, "rest": 75,
+          "notes": "Back foot on the bench. Go bodyweight first; add dumbbells once it feels steady.",
+          "byWeek": [ { "sets": 2 }, { "sets": 2 }, { "sets": 2 }, { "sets": 3 } ] },
+        { "id": "hip-thrust", "name": "Dumbbell hip thrust", "type": "strength", "sets": 3, "reps": "12-15", "rest": 60,
+          "notes": "Upper back against the bench, dumbbell across your hips (or a band just above your knees). Squeeze your glutes hard at the top." },
+        { "id": "plank", "name": "Plank", "type": "timed", "sets": 3, "rest": 45, "seconds": 30,
+          "notes": "Elbows under shoulders, squeeze glutes, don't let your hips sag.",
+          "byWeek": [ { "seconds": 30 }, { "seconds": 30 }, { "seconds": 35 }, { "seconds": 40 }, { "seconds": 45 }, { "seconds": 45 }, { "seconds": 50 }, { "seconds": 60 } ] },
+        { "id": "dead-bug", "name": "Dead bug", "type": "strength", "sets": 3, "reps": "8", "perSide": true, "rest": 45,
+          "notes": "On your back, lower your opposite arm and leg slowly while keeping your lower back pressed into the floor." },
+        { "id": "cool-down", "name": "Cool-down stretch", "type": "timed", "sets": 1, "seconds": 300,
+          "notes": "Hamstrings, quads, hip flexors, glutes. About 30 seconds each side." }
+      ]
+    },
+    {
+      "id": "d2",
+      "name": "Day 2 · Run intervals",
+      "minutes": 50,
+      "exercises": [
+        { "id": "run-intervals", "name": "Run/walk intervals", "type": "run",
+          "notes": "Easy pace: you should be able to talk in short sentences. The timer beeps at every switch.",
+          "byWeek": [
+            { "plan": "5 min walk, then 8 × (1 min run, 1½ min walk), 5 min walk", "warmup": 300, "repeat": 8, "run": 60,  "walk": 90,  "cooldown": 300 },
+            { "plan": "5 min walk, then 6 × (2 min run, 1 min walk), 5 min walk",   "warmup": 300, "repeat": 6, "run": 120, "walk": 60,  "cooldown": 300 },
+            { "plan": "5 min walk, then 5 × (3 min run, 1½ min walk), 5 min walk", "warmup": 300, "repeat": 5, "run": 180, "walk": 90,  "cooldown": 300 },
+            { "plan": "5 min walk, then 4 × (5 min run, 1½ min walk), 5 min walk", "warmup": 300, "repeat": 4, "run": 300, "walk": 90,  "cooldown": 300 },
+            { "plan": "5 min walk, then 3 × (8 min run, 1½ min walk), 5 min walk", "warmup": 300, "repeat": 3, "run": 480, "walk": 90,  "cooldown": 300 },
+            { "plan": "5 min walk, then 2 × (12 min run, 2 min walk), 5 min walk", "warmup": 300, "repeat": 2, "run": 720, "walk": 120, "cooldown": 300 },
+            { "plan": "5 min walk, 25 min easy run without stopping, 5 min walk",  "warmup": 300, "repeat": 1, "run": 1500, "cooldown": 300 },
+            { "plan": "5 min walk, 30 min easy run without stopping, 5 min walk",  "warmup": 300, "repeat": 1, "run": 1800, "cooldown": 300 }
+          ] },
+        { "id": "side-plank", "name": "Side plank", "type": "timed", "sets": 2, "perSide": true, "rest": 30, "seconds": 20,
+          "notes": "Elbow under shoulder, body in a straight line. Do both sides each set.",
+          "byWeek": [ { "seconds": 20 }, { "seconds": 20 }, { "seconds": 25 }, { "seconds": 25 }, { "seconds": 30 }, { "seconds": 30 }, { "seconds": 35 }, { "seconds": 40 } ] },
+        { "id": "bird-dog", "name": "Bird dog", "type": "strength", "sets": 2, "reps": "10", "perSide": true, "rest": 30,
+          "notes": "On hands and knees, reach the opposite arm and leg out long, pause for a second, return slowly." },
+        { "id": "run-stretch", "name": "Mobility & stretch", "type": "timed", "sets": 1, "seconds": 600,
+          "notes": "Calves, hamstrings, quads, hip flexors, glutes, then a few slow deep squats." }
+      ]
+    },
+    {
+      "id": "d3",
+      "name": "Day 3 · Upper body",
+      "minutes": 60,
+      "exercises": [
+        { "id": "upper-warm-up", "name": "Warm-up", "type": "timed", "sets": 1, "seconds": 300,
+          "notes": "Arm circles, 15 band pull-aparts, 10 push-ups with hands on the bench, 5 scapular hangs from the bar." },
+        { "id": "db-bench-press", "name": "Dumbbell bench press", "type": "strength", "sets": 3, "reps": "8-12", "rest": 90,
+          "notes": "Shoulder blades squeezed back, feet planted. Lower to the outside of your chest, press up and slightly in." },
+        { "id": "pull-up", "name": "Pull-up", "type": "strength", "sets": 3, "reps": "max", "rest": 120,
+          "notes": "Use a band looped over the bar under your knee or foot if needed. Can't do one yet? Jump up and lower yourself slowly over 3–5 seconds. Log your reps." },
+        { "id": "one-arm-db-row", "name": "One-arm dumbbell row", "type": "strength", "sets": 3, "reps": "10", "perSide": true, "rest": 75,
+          "notes": "One knee and hand on the bench, back flat. Pull the dumbbell towards your hip." },
+        { "id": "db-shoulder-press", "name": "Seated dumbbell shoulder press", "type": "strength", "sets": 3, "reps": "8-12", "rest": 90,
+          "notes": "Sit upright on the bench (or stand). Press up without arching your lower back." },
+        { "id": "band-face-pull", "name": "Band face pull", "type": "strength", "sets": 3, "reps": "15", "rest": 60,
+          "notes": "Anchor the band at head height (the pull-up bar works). Pull towards your face with your elbows high and wide." },
+        { "id": "db-curl", "name": "Dumbbell curl", "type": "strength", "sets": 2, "reps": "10-12", "rest": 60,
+          "notes": "Elbows pinned to your sides, no swinging." },
+        { "id": "overhead-triceps-extension", "name": "Overhead triceps extension", "type": "strength", "sets": 2, "reps": "10-12", "rest": 60,
+          "notes": "Hold one dumbbell with both hands overhead, lower it behind your head, extend back up." },
+        { "id": "hanging-knee-raise", "name": "Hanging knee raise", "type": "strength", "sets": 3, "reps": "8-12", "rest": 60,
+          "notes": "Hang from the bar and bring your knees up towards your chest without swinging." },
+        { "id": "upper-cool-down", "name": "Cool-down stretch", "type": "timed", "sets": 1, "seconds": 300,
+          "notes": "Chest, lats, shoulders, triceps." }
+      ]
+    },
+    {
+      "id": "d4",
+      "name": "Day 4 · 5K",
+      "minutes": 55,
+      "exercises": [
+        { "id": "5k", "name": "5K", "type": "run", "distance": 5,
+          "notes": "Cover the full 5 km every week. Keep repeating the cycle until you reach 5 km. Log your total time to track your 5K.",
+          "byWeek": [
+            { "plan": "5 min walk, then cycles of 1 min jog / 4 min brisk walk until you reach 5 km",  "warmup": 300, "repeat": 8, "run": 60,  "walk": 240 },
+            { "plan": "5 min walk, then cycles of 2 min jog / 3 min brisk walk until you reach 5 km",  "warmup": 300, "repeat": 8, "run": 120, "walk": 180 },
+            { "plan": "5 min walk, then cycles of 3 min run / 2 min walk until you reach 5 km",        "warmup": 300, "repeat": 7, "run": 180, "walk": 120 },
+            { "plan": "5 min walk, then cycles of 5 min run / 1½ min walk until you reach 5 km",      "warmup": 300, "repeat": 6, "run": 300, "walk": 90 },
+            { "plan": "5 min walk, then cycles of 8 min run / 1 min walk until you reach 5 km",        "warmup": 300, "repeat": 4, "run": 480, "walk": 60 },
+            { "plan": "5 min walk, then cycles of 12 min run / 1 min walk until you reach 5 km",       "warmup": 300, "repeat": 3, "run": 720, "walk": 60 },
+            { "plan": "Run the full 5K at an easy pace. Walk breaks only if you need them." },
+            { "plan": "5K time trial: warm up well, then run your best 5K." }
+          ] },
+        { "id": "band-pull-apart", "name": "Band pull-apart", "type": "strength", "sets": 2, "reps": "15", "rest": 30,
+          "notes": "Arms straight in front, pull the band apart to your chest. Good for posture after a run." },
+        { "id": "5k-stretch", "name": "Mobility & stretch", "type": "timed", "sets": 1, "seconds": 600,
+          "notes": "Calves, hamstrings, quads, hip flexors, glutes." }
+      ]
+    }
+  ]
+}
